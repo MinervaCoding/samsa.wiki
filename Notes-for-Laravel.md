@@ -4,3 +4,5 @@ Um Laravel die Änderungen in dem Style in scss Überwachen zu lassen, muss in d
 Übersetzen ohne Überwachung: <npm run dev>
 
 Übersetzen mit Überwachung:  <npm run watch>
+
+`Test`
