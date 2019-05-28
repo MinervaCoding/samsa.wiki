@@ -14,4 +14,4 @@
 
 sudo apt install dia
 
-[LInk zur DIA Datei](https://www.dropbox.com/s/n6erlyubxct4jth/samsadb.dia?dl=0)
+In der Dropbox...
